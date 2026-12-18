@@ -1,0 +1,6 @@
+﻿"Number","Name","Status","Findings","Level","Phase","Area (m²)","Element ID"
+"101","Entrance foyer","Clear","","Ground","New construction","32.78","8301"
+"102","Living room","Fix","Repeated number","Ground","New construction","32.78","8302"
+"102","Dining room","Fix","Repeated number","Ground","New construction","17.36","8303"
+"103","Utility","Fix","Unplaced room","Ground","New construction","0.00","8304"
+"104","Store","Fix","Zero area - inspect enclosure or overlaps","Ground","New construction","0.00","8305"

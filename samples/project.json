@@ -1,0 +1,104 @@
+{
+  "project": "Sample \u00b7 Courtyard House",
+  "sheets": [
+    {
+      "number": "A-101",
+      "name": "Ground floor plan",
+      "date": "18 Dec 2026",
+      "revision": "02",
+      "rev_date": "17 Dec 2026",
+      "author": "TK",
+      "checker": "AS",
+      "blocks": 1,
+      "views": 2,
+      "schedules": 0,
+      "id": 4311
+    },
+    {
+      "number": "A-102",
+      "name": "First floor plan",
+      "date": "18 Dec 2026",
+      "revision": "02",
+      "rev_date": "17 Dec 2026",
+      "author": "TK",
+      "checker": "",
+      "blocks": 1,
+      "views": 2,
+      "schedules": 0,
+      "id": 4312
+    },
+    {
+      "number": "A-301",
+      "name": "Stair section",
+      "date": "18 Dec 2026",
+      "revision": "02",
+      "rev_date": "17 Dec 2026",
+      "author": "TK",
+      "checker": "AS",
+      "blocks": 0,
+      "views": 0,
+      "schedules": 0,
+      "id": 4313
+    },
+    {
+      "number": "A-601",
+      "name": "Door schedule",
+      "date": "18 Dec 2026",
+      "revision": "02",
+      "rev_date": "17 Dec 2026",
+      "author": "TK",
+      "checker": "AS",
+      "blocks": 1,
+      "views": 0,
+      "schedules": 1,
+      "id": 4314
+    }
+  ],
+  "rooms": [
+    {
+      "number": "101",
+      "name": "Entrance foyer",
+      "area": 32.78,
+      "placed": true,
+      "level": "Ground",
+      "phase": "New construction",
+      "id": 8301
+    },
+    {
+      "number": "102",
+      "name": "Living room",
+      "area": 32.78,
+      "placed": true,
+      "level": "Ground",
+      "phase": "New construction",
+      "id": 8302
+    },
+    {
+      "number": "102",
+      "name": "Dining room",
+      "area": 17.36,
+      "placed": true,
+      "level": "Ground",
+      "phase": "New construction",
+      "id": 8303
+    },
+    {
+      "number": "103",
+      "name": "Utility",
+      "area": 0,
+      "placed": false,
+      "level": "Ground",
+      "phase": "New construction",
+      "id": 8304
+    },
+    {
+      "number": "104",
+      "name": "Store",
+      "area": 0,
+      "placed": true,
+      "level": "Ground",
+      "phase": "New construction",
+      "id": 8305
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample · Courtyard House | TROVIAN</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#142e35;font:15px Arial,sans-serif}
+main,header{padding:28px 5vw}header{background:#112f36;color:white;border-top:5px solid #bbeb83}
+b{letter-spacing:3px;font-size:12px;color:#bbeb83}time{float:right;font-size:12px}h1{font-size:clamp(24px,4vw,44px);margin:32px 0 12px}p{line-height:1.5}nav{display:flex;gap:8px;flex-wrap:wrap}input,button{font:inherit;border:1px solid #b7c5c2;background:white;padding:10px 14px;border-radius:6px}input{flex:1;min-width:160px}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#184e51}div{overflow:auto;border:1px solid #d6deda;border-radius:8px;background:white}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:13px;white-space:nowrap;border-bottom:1px solid #edf0ec}th{background:#e3ebe7;font-size:12px}td:first-child{font-weight:bold}td:nth-child(4){white-space:normal;min-width:215px;line-height:1.45}td:nth-child(3){color:#096750;font-weight:bold}.Fix td:nth-child(3){color:#b13525}.Review td:nth-child(3){color:#945408}small,footer{color:#5c7072;font-size:13px}h2{margin:30px 0 12px}footer{margin-top:24px;line-height:1.6}
+</style><header><time>18 Dec 2026  /  18:47</time><b>TROVIAN</b><h1>Sample · Courtyard House</h1>Drawing issue review &nbsp; / &nbsp; Sheets and rooms</header>
+<main><nav><button aria-pressed="true" data-filter="">All</button><button data-filter="Fix">Fix · 5</button><button data-filter="Review">Review · 1</button><button data-filter="Clear">Clear · 3</button><input type="search" placeholder="Find a sheet, room or ID" aria-label="Search records"></nav>
+<section><h2>Sheets <small>4</small></h2><div><table><thead><tr><th>Number</th><th>Name</th><th>Status</th><th>Findings</th><th>Sheet issue date</th><th>Current rev.</th><th>Rev. date</th><th>Drawn by</th><th>Checked by</th><th>Title blocks</th><th>Viewports</th><th>Schedules</th><th>Element ID</th></tr></thead><tbody><tr class="Clear"><td>A-101</td><td>Ground floor plan</td><td>Clear</td><td></td><td>18 Dec 2026</td><td>02</td><td>17 Dec 2026</td><td>TK</td><td>AS</td><td>1</td><td>2</td><td>0</td><td>4311</td></tr><tr class="Review"><td>A-102</td><td>First floor plan</td><td>Review</td><td>Missing checked by</td><td>18 Dec 2026</td><td>02</td><td>17 Dec 2026</td><td>TK</td><td></td><td>1</td><td>2</td><td>0</td><td>4312</td></tr><tr class="Fix"><td>A-301</td><td>Stair section</td><td>Fix</td><td>Missing title block / No viewport or schedule</td><td>18 Dec 2026</td><td>02</td><td>17 Dec 2026</td><td>TK</td><td>AS</td><td>0</td><td>0</td><td>0</td><td>4313</td></tr><tr class="Clear"><td>A-601</td><td>Door schedule</td><td>Clear</td><td></td><td>18 Dec 2026</td><td>02</td><td>17 Dec 2026</td><td>TK</td><td>AS</td><td>1</td><td>0</td><td>1</td><td>4314</td></tr></tbody></table></div></section><section><h2>Rooms <small>5</small></h2><div><table><thead><tr><th>Number</th><th>Name</th><th>Status</th><th>Findings</th><th>Level</th><th>Phase</th><th>Area (m²)</th><th>Element ID</th></tr></thead><tbody><tr class="Clear"><td>101</td><td>Entrance foyer</td><td>Clear</td><td></td><td>Ground</td><td>New construction</td><td>32.78</td><td>8301</td></tr><tr class="Fix"><td>102</td><td>Living room</td><td>Fix</td><td>Repeated number</td><td>Ground</td><td>New construction</td><td>32.78</td><td>8302</td></tr><tr class="Fix"><td>102</td><td>Dining room</td><td>Fix</td><td>Repeated number</td><td>Ground</td><td>New construction</td><td>17.36</td><td>8303</td></tr><tr class="Fix"><td>103</td><td>Utility</td><td>Fix</td><td>Unplaced room</td><td>Ground</td><td>New construction</td><td>0.00</td><td>8304</td></tr><tr class="Fix"><td>104</td><td>Store</td><td>Fix</td><td>Zero area - inspect enclosure or overlaps</td><td>Ground</td><td>New construction</td><td>0.00</td><td>8305</td></tr></tbody></table></div></section>
+<footer>Counts refer to records. Clear means no configured checks were triggered. Verify issue dates, revisions and drawing contents manually.<br>Placeholder sheets and linked files excluded. Room numbers compared across all phases. Scroll tables sideways for element IDs.</footer></main>
+<script>
+const search=document.querySelector('input'), buttons=document.querySelectorAll('button');
+let filter='';
+function update(){
+ document.querySelectorAll('section').forEach(s=>{
+ let n=0;
+ s.querySelectorAll('tbody tr').forEach(r=>{
+ r.hidden=(filter && filter!==r.className)||!Array.from(r.cells).some(c=>c.textContent.toLowerCase().includes(search.value.trim().toLowerCase()));
+ if(!r.hidden)n++;
+ });
+ s.querySelector('small').textContent=n+' shown';
+ });
+}
+buttons.forEach(b=>b.onclick=()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));update()});
+search.oninput=update;
+</script></html>

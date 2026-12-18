@@ -1,0 +1,5 @@
+﻿"Number","Name","Status","Findings","Sheet issue date","Current rev.","Rev. date","Drawn by","Checked by","Title blocks","Viewports","Schedules","Element ID"
+"A-101","Ground floor plan","Clear","","18 Dec 2026","02","17 Dec 2026","TK","AS","1","2","0","4311"
+"A-102","First floor plan","Review","Missing checked by","18 Dec 2026","02","17 Dec 2026","TK","","1","2","0","4312"
+"A-301","Stair section","Fix","Missing title block / No viewport or schedule","18 Dec 2026","02","17 Dec 2026","TK","AS","0","0","0","4313"
+"A-601","Door schedule","Clear","","18 Dec 2026","02","17 Dec 2026","TK","AS","1","0","1","4314"
